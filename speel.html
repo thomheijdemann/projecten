@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Laden...</title>
+  <style>
+    /* Opent één versleuteld spel, filmpje of nummer uit spellen/<id>.bin met dezelfde code als de site. */
+    * { box-sizing: border-box; }
+    html, body { margin: 0; height: 100%; }
+    body {
+      min-height: 100vh; display: grid; place-items: center; padding: 20px;
+      background: #14161c; color: #eef0f3; font: 16px/1.5 Arial, sans-serif;
+      background-image: linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    .vak { width: min(420px, 100%); border: 2px solid #eef0f3; background: #1c1f27; padding: 26px; }
+    h1 { font-size: 24px; margin: 0 0 12px; }
+    p { margin: 0 0 14px; color: #a9afbb; font-size: 15px; }
+    .balk { height: 14px; border: 2px solid #eef0f3; }
+    .balk div { height: 100%; width: 0; background: #ffcc33; transition: width 0.15s; }
+    input { width: 100%; font-size: 18px; padding: 10px 12px; border: 2px solid #eef0f3; background: #14161c; color: #fff; outline: none; }
+    input:focus { border-color: #ffcc33; }
+    button { width: 100%; margin-top: 10px; font-size: 17px; font-weight: bold; padding: 10px; border: 0; cursor: pointer; background: #ffcc33; color: #14161c; }
+    #melding { min-height: 22px; margin-top: 10px; font-size: 14px; color: #ff6b6b; }
+    a { color: #ffcc33; }
+    .speler { width: min(1100px, 100%); }
+    .speler h1 { margin-bottom: 14px; }
+    video, audio { width: 100%; max-height: 80vh; background: #000; border: 2px solid #eef0f3; display: block; }
+    audio { background: #1c1f27; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body>
+  <div class="vak" id="laden">
+    <h1 id="titel">Laden...</h1>
+    <p id="uitleg">Even geduld, het wordt opgehaald.</p>
+    <div class="balk"><div id="vul"></div></div>
+    <div id="melding" role="alert"></div>
+  </div>
+
+  <form class="vak" id="slot" hidden autocomplete="off">
+    <h1>Code nodig</h1>
+    <p>Typ de code van de website om dit te openen.</p>
+    <input id="code" type="password" placeholder="Code" aria-label="Code" required>
+    <button type="submit">Openen</button>
+    <div id="fout" role="alert" style="min-height:22px;margin-top:10px;font-size:14px;color:#ff6b6b"></div>
+  </form>
+
+  <script>
+  {
+    const zoek = new URLSearchParams(location.search);
+    const id = zoek.get("s") || "", naam = (zoek.get("n") || id).slice(0, 60);
+    const $ = x => document.getElementById(x);
+    $("titel").textContent = naam;
+    document.title = naam;
+
+    function leesCode() {
+      try { return sessionStorage.getItem("projecten-code") || localStorage.getItem("projecten-code"); } catch (e) { return null; }
+    }
+    function fout(tekst) { $("melding").textContent = tekst; $("uitleg").textContent = ""; }
+
+    // ophalen met voortgang
+    async function haal() {
+      const r = await fetch("spellen/" + id + ".bin");
+      if (!r.ok) throw new Error("niet gevonden");
+      const lengte = +r.headers.get("Content-Length") || 0, lezer = r.body.getReader(), stukken = [];
+      let binnen = 0;
+      for (;;) {
+        const { done, value } = await lezer.read();
+        if (done) break;
+        stukken.push(value); binnen += value.length;
+        if (lengte) $("vul").style.width = Math.min(100, binnen / lengte * 100) + "%";
+        $("uitleg").textContent = (binnen / 1048576).toFixed(1) + " MB" + (lengte ? " van " + (lengte / 1048576).toFixed(1) + " MB" : "");
+      }
+      const alles = new Uint8Array(binnen); let plek = 0;
+      for (const s of stukken) { alles.set(s, plek); plek += s.length; }
+      return alles;
+    }
+
+    async function ontsleutel(data, code) {
+      const basis = await crypto.subtle.importKey("raw", new TextEncoder().encode(code.trim().toLowerCase()), "PBKDF2", false, ["deriveKey"]);
+      const sleutel = await crypto.subtle.deriveKey({ name: "PBKDF2", salt: data.slice(0, 16), iterations: 600000, hash: "SHA-256" },
+        basis, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
+      return new Uint8Array(await crypto.subtle.decrypt({ name: "AES-GCM", iv: data.slice(16, 28) }, sleutel, data.slice(28)));
+    }
+
+    function toon(inhoud) {
+      const soort = inhoud[0], rest = inhoud.slice(1);
+      if (soort === 0) {                            // een spel: de pagina wordt het spel zelf
+        const html = new TextDecoder().decode(rest);
+        document.open(); document.write(html); document.close();
+        return;
+      }
+      const url = URL.createObjectURL(new Blob([rest], { type: soort === 1 ? "audio/mpeg" : "video/mp4" }));
+      document.body.innerHTML = "";
+      const vak = document.createElement("div"); vak.className = "speler";
+      const h = document.createElement("h1"); h.textContent = naam;
+      const m = document.createElement(soort === 1 ? "audio" : "video");
+      m.src = url; m.controls = true; m.autoplay = true; m.playsInline = true;
+      vak.append(h, m); document.body.append(vak);
+    }
+
+    let data = null;
+    async function probeer(code) {
+      try {
+        toon(await ontsleutel(data, code));
+        try { sessionStorage.setItem("projecten-code", code); } catch (e) {}
+        return true;
+      } catch (e) { return false; }
+    }
+
+    async function start() {
+      if (!/^[a-z0-9]+$/.test(id)) { fout("Dit spel bestaat niet."); return; }
+      if (!window.crypto || !crypto.subtle) { fout("Deze browser kan het niet openen. Probeer Chrome, Edge, Safari of Firefox."); return; }
+      try { data = await haal(); } catch (e) { fout("Ophalen lukte niet. Probeer het opnieuw."); return; }
+      $("uitleg").textContent = "Openen...";
+      const bewaard = leesCode();
+      if (bewaard && await probeer(bewaard)) return;
+      $("laden").hidden = true; $("slot").hidden = false; $("code").focus();
+    }
+
+    $("slot").addEventListener("submit", async e => {
+      e.preventDefault();
+      if (!(await probeer($("code").value))) { $("fout").textContent = "Verkeerde code."; $("code").select(); }
+    });
+    start();
+  }
+  </script>
+</body>
+</html>
