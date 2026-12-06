@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mijn games en projecten</title>
+  <style>
+    /* Slot voor de website: eerst de code, dan pas de site (die versleuteld in kluis.js zit). */
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: grid; place-items: center; padding: 20px;
+      background: #14161c; color: #eef0f3; font: 16px/1.5 Arial, sans-serif;
+      background-image: linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+      background-size: 32px 32px;
+    }
+    form { width: min(380px, 100%); border: 2px solid #eef0f3; background: #1c1f27; padding: 28px; animation: erin 0.5s ease-out both; }
+    @keyframes erin { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+    .slot { width: 44px; height: 44px; margin-bottom: 14px; position: relative; }
+    .slot::before { content: ""; position: absolute; left: 10px; top: 0; width: 24px; height: 22px; border: 5px solid #ffcc33; border-bottom: 0; }
+    .slot::after { content: ""; position: absolute; left: 4px; top: 20px; width: 36px; height: 24px; background: #ffcc33; }
+    form.open .slot::before { transform: translateX(14px) translateY(-4px); transition: transform 0.3s; }
+    h1 { font-size: 24px; margin: 0 0 6px; }
+    p { margin: 0 0 18px; color: #a9afbb; font-size: 15px; }
+    input {
+      width: 100%; font-size: 18px; padding: 10px 12px; border: 2px solid #eef0f3; background: #14161c; color: #fff;
+      letter-spacing: 1px; outline: none;
+    }
+    input:focus { border-color: #ffcc33; }
+    button {
+      width: 100%; margin-top: 10px; font-size: 17px; font-weight: bold; padding: 10px; border: 0; cursor: pointer;
+      background: #ffcc33; color: #14161c;
+    }
+    button:disabled { opacity: 0.6; cursor: wait; }
+    label { display: flex; gap: 8px; align-items: center; margin-top: 12px; font-size: 14px; color: #a9afbb; }
+    label input { width: auto; }
+    #melding { min-height: 22px; margin-top: 10px; font-size: 14px; color: #ff6b6b; }
+    form.fout { animation: schud 0.35s; }
+    @keyframes schud { 25% { transform: translateX(-8px); } 50% { transform: translateX(8px); } 75% { transform: translateX(-4px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important; } }
+  </style>
+</head>
+<body>
+  <form id="slot" autocomplete="off">
+    <div class="slot" aria-hidden="true"></div>
+    <h1>Mijn games en projecten</h1>
+    <p>Deze website zit op slot. Typ de code die je gekregen hebt.</p>
+    <input id="code" type="password" placeholder="Code" aria-label="Code" required>
+    <button id="knop" type="submit" disabled>Laden...</button>
+    <label><input id="onthoud" type="checkbox" checked> Onthoud de code op dit apparaat</label>
+    <div id="melding" role="alert"></div>
+  </form>
+
+  <script src="kluis.js"></script>
+  <script>
+  {
+    const form = document.getElementById("slot"), veld = document.getElementById("code");
+    const knop = document.getElementById("knop"), melding = document.getElementById("melding");
+    const b64 = s => Uint8Array.from(atob(s), c => c.charCodeAt(0));
+
+    async function open(code) {
+      const K = window.KLUIS;
+      const basis = await crypto.subtle.importKey("raw", new TextEncoder().encode(code.trim().toLowerCase()), "PBKDF2", false, ["deriveKey"]);
+      const sleutel = await crypto.subtle.deriveKey({ name: "PBKDF2", salt: b64(K.zout), iterations: K.rondes, hash: "SHA-256" },
+        basis, { name: "AES-GCM", length: 256 }, false, ["decrypt"]);
+      const html = await crypto.subtle.decrypt({ name: "AES-GCM", iv: b64(K.iv) }, sleutel, b64(K.data));  // faalt bij een foute code
+      return new TextDecoder().decode(html);
+    }
+    function toon(html) {
+      document.open(); document.write(html); document.close();
+    }
+    function bewaar(code) { try { localStorage.setItem("projecten-code", code); } catch (e) {} }
+    function vergeet() { try { localStorage.removeItem("projecten-code"); } catch (e) {} }
+
+    async function start() {
+      if (!window.KLUIS) { melding.textContent = "De website kon niet laden. Probeer het opnieuw."; return; }
+      if (!window.crypto || !crypto.subtle) { melding.textContent = "Deze browser kan het slot niet openen. Probeer Chrome, Edge, Safari of Firefox."; return; }
+      let bewaard = null;
+      try { bewaard = localStorage.getItem("projecten-code"); } catch (e) {}
+      if (bewaard) {
+        try { toon(await open(bewaard)); return; } catch (e) { vergeet(); }
+      }
+      knop.disabled = false; knop.textContent = "Openen"; veld.focus();
+    }
+
+    form.addEventListener("submit", async e => {
+      e.preventDefault();
+      knop.disabled = true; knop.textContent = "Openen..."; melding.textContent = "";
+      try {
+        const html = await open(veld.value);
+        if (document.getElementById("onthoud").checked) bewaar(veld.value); else vergeet();
+        form.classList.add("open");
+        setTimeout(() => toon(html), 300);
+      } catch (err) {
+        melding.textContent = "Verkeerde code.";
+        form.classList.remove("fout"); void form.offsetWidth; form.classList.add("fout");
+        knop.disabled = false; knop.textContent = "Openen"; veld.select();
+      }
+    });
+    start();
+  }
+  </script>
+</body>
+</html>
