@@ -1,0 +1,198 @@
+# Open-source spellen (js13kGames)
+
+Elk spel staat in zijn eigen map met LICENSE.txt. Enige verandering: één regel in index.html die ../toetsen.js laadt (toetsen vanuit de feed).
+
+- Dante (2022) door Salvatore Previti - MIT - https://github.com/SalvatorePreviti/js13k-2022
+- 13th Floor (2024) door Rob Louie - MIT - https://github.com/roblouie/js13k-2024
+- Norman the Necromancer (2022) door Dan Prince - Unlicense - https://github.com/danprince/norman-the-necromancer
+- 13 Steps to Escape (2024) door Jonathan Vallet - MIT - https://github.com/jonathan-vallet/js13k-2024
+- Tiny Yurts (2023) door burntcustard - MIT - https://github.com/burntcustard/tiny-yurts
+- Brewing Disaster (2024) door Adrien Guéret - Apache-2.0 - https://github.com/adrien-gueret/brewing_disaster
+- Non-Mewtonian Cat (2025) door Mohammed Saud - GPL-3.0 - https://github.com/rottencandy/js13k2025
+- Phantomicus (2024) door Cody Ebberson - MIT - https://github.com/codyebberson/js13k-phantomicus
+- Whiskers Witch Adventure (2025) door Rob Louie - MIT - https://github.com/roblouie/js13k-2025
+- Kuro Neko Market (2025) door Federico Tibaldo - GPL-3.0 - https://github.com/fedetibaldo/kuro-neko-market-js13k2025
+- Infernal Throne (2022) door Ariel Wexler - MIT - https://github.com/arikwex/infernal-sigil
+- Feast Night (2023) door Almar Suarez - MIT - https://github.com/wololoa/js13k2023
+- Aargh! Triskaideka attacks! (2024) door Christoph Schansky - MIT - https://github.com/DerBenniBanni/js13k2024_Triskaideka
+- Six And Seven (2024) door Ryan Malm - MIT - https://github.com/Rybar/JS13K2024
+- DEAD AGAIN (2022) door Jonas Olmstead, Jesper Rasmussen - MIT - https://github.com/sanojian/js13k_2022
+- Catapoolt (2025) door Gleb Volkov - MIT - https://github.com/malec-palec/catapoolt
+- WitchCup1276 (2023) door Christoph Schansky - GPL-3.0 - https://github.com/DerBenniBanni/js13k2023_witch_racing
+- Meow Mountain (2025) door João Lopes - MIT - https://github.com/lopis/meow-mountain
+- Xiicur Surviivors (2024) door Mohammed Saud - GPL-3.0 - https://github.com/rottencandy/js13k2024
+- Number Knight (2023) door Adrien Guéret - Apache-2.0 - https://github.com/adrien-gueret/number_knight
+- Wash the cat (2025) door Homer Dilpleu - MIT - https://github.com/HomerDilpleu/WashTheCat
+- SpacePi (2012) door Jack Rugile - MIT - https://github.com/jackrugile/spacepi-js13k
+- Radius Raid (2013) door Jack Rugile - MIT - https://github.com/jackrugile/radius-raid-js13k
+- Elematter (2014) door Jack Rugile - MIT - https://github.com/jackrugile/elematter-js13k
+- ChessPursuit (2015) door Saturnyn - MIT - https://github.com/Saturnyn/ChessPursuit
+- Save The Forest (2016) door Varun Malhotra - MIT - https://github.com/softvar/save-the-forest
+- A Day In The Life (2017) door Mattia Fortunati - MIT - https://github.com/MattiaFortunati/a_day_in_the_life
+- UNDERRUN (2018) door Dominic Szablewski - MIT - https://github.com/phoboslab/underrun
+- OS13k (2020) door Frank Force - GPL-3.0 - https://github.com/KilledByAPixel/OS13k
+- Miami Mice (2025) door Christoph Schansky - MIT - https://github.com/DerBenniBanni/js13k2025_miami_mice
+- MINIPUNK (2020) door Cody Ebberson - MIT - https://github.com/codyebberson/js13k-minipunk
+- Space Huggers (2021) door Frank Force - GPL-3.0 - https://github.com/KilledByAPixel/SpaceHuggers
+- Blind Fear (2024) door Marco Fernandes - MIT - https://github.com/ZYXPlay/js13k-2024
+- Yet Another Doom Clone (2019) door Nicholas Carlini - GPL-3.0 - https://github.com/carlini/js13k2019-yet-another-doom-clone
+- A moment lost in time. (2017) door Michał Budzyński, Stanisław Małolepszy - ISC - https://github.com/piesku/moment-lost
+- Do Not Make 13 (2024) door Pim Schreurs - MIT - https://github.com/sirxemic/js13k-2024
+- Runekeeper (2023) door Ariel Wexler - MIT - https://github.com/arikwex/runekeeper
+- Black Cat on a Hot Tin Roof (2025) door Csaba Csecskedi - MIT - https://github.com/tricsi/blackcat
+- Glitchcon (2016) door Marc - MIT - https://github.com/pachacamac/js13kgames_2016_glitchcon
+- Escape the pit (2014) door Mark Vasilkov - MIT - https://github.com/mvasilkov/escape-js13k
+- The Cursed Mirror (2015) door morazor - MIT - https://github.com/morazor/TCM
+- CHOCH (2020) door Konstantin Guschin, lampy - WTFPL - https://github.com/kostik1337/CHOCH
+- The Unavoidable (2022) door Cody Ebberson - MIT - https://github.com/codyebberson/js13k-unavoidable
+- xx142-b2.exe (2019) door Ben Clark, Salvatore Previti - MIT - https://github.com/bencoder/js13k-2019
+- Re-Wire (2018) door Jan Mankopf - MIT - https://github.com/jmankopf/js13k-rewire
+- Dont Risk Your Life (2017) door Varun Malhotra - MIT - https://github.com/softvar/dont_risk_your_life
+- The Last Spartan (2020) door Michael Ferron - MIT - https://github.com/ferronsays/js13k-TheLastSpartan
+- Stand By Me (2022) door Jerome Lecomte - MIT - https://github.com/herebefrogs/stand-by-me
+- Space Garden (2021) door Ryan Malm - MIT - https://github.com/Rybar/JS13k2021
+- Nexus overload (2016) door Pixel Jerry - GPL-3.0 - https://github.com/PixelJerry/JS13K_Nexus_overload
+- Khan - Westward Conquest (2023) door Ben Fox - MIT - https://github.com/BenjaminWFox/KHAN-js13k-2023
+- The Wandering Wraith (2019) door Mateusz Tomczyk - MIT - https://github.com/tulustul/The-Wandering-Wraith
+- VIER - Wizard Wars (2014) door Giovanny Beltrán - MIT - https://github.com/agar3s/vier
+- Exo (2018) door Jack Oatley, Anton K. - MIT - https://github.com/scorp200/td13k
+- It's a Lovely Day for a Drive (2015) door Jay Oster - MIT - https://github.com/blipjoy/lovelydrive
+- The Mongol Horde (2023) door Reece Bennett - MIT - https://github.com/reece-bennett/js13k2023
+- Stolen Sword (2020) door Ian Chiao - MIT - https://github.com/chiaogu/stolen-sword
+- Floor Thirteen (2013) door Florent Cailhol - MIT - https://github.com/ooflorent/js13k-floor13
+- Search of Sounds (2017) door Vitalii Liapin - GPL-3.0 - https://github.com/ViLPy/search-of-sounds
+- Twisty Polyhedra (2018) door Aditya - GPL-3.0 - https://github.com/aditya-r-m/twisty-polyhedra
+- The Adventures of Captain Callisto (2021) door Cody Ebberson - MIT - https://github.com/codyebberson/js13k-callisto
+- Pawfect Stack - Oracle of Chaos (2025) door Adrien Guéret - Apache-2.0 - https://github.com/adrien-gueret/pawfect-stack-oracle-of-chaos
+- Island Not Found (2020) door Ben Clark, Salvatore Previti - MIT - https://github.com/SalvatorePreviti/js13k-2020
+- Black Cat Potions (2025) door Sebastian Dorn - MIT - https://github.com/sebadorn/js13k-2025-black-cat
+- GLITCHICKEN (2016) door Mattia Fortunati - MIT - https://github.com/MattiaFortunati/glitchicken
+- Swimming With Sharks (2022) door Markus Fisch - Unlicense - https://github.com/markusfisch/SwimmingWithSharks
+- Superstitious Story (2024) door Csaba Csecskedi - MIT - https://github.com/tricsi/triska
+- Flappy Box (2015) door Matei Copot - MIT - https://github.com/towc/flappyBox
+- PACKABUNCHAS (2021) door Mattia Fortunati - MIT - https://github.com/MattiaFortunati/packabunchas
+- Lost in a Space Odyssey (2017) door Marc Guinea - MIT - https://github.com/mguinea/lost-in-a-space-odyssey
+- Pawfect Stack - Oracle of Order (2025) door Adrien Guéret - Apache-2.0 - https://github.com/adrien-gueret/pawfect-stack-oracle-of-order
+- Highway 404 (2020) door Jerome Lecomte - MIT - https://github.com/herebefrogs/highway-404
+- SPACECRAFT (2018) door Csaba Csecskedi - MIT - https://github.com/tricsi/spacecraft
+- Death's Apprentice (2022) door Christoph Schansky - GPL-3.0 - https://github.com/DerBenniBanni/js13k_2022_deaths_apprentice
+- Warp Station 13K (2021) door Alexander Petrov - CC0-1.0 - https://github.com/baturinsky/spacegl
+- FOURFOLD (2020) door Mohammed Saud - MIT - https://github.com/rottencandy/js13k2020
+- LibreCraft (2019) door Indigo McDonald - GPL-3.0 - https://github.com/psiie/13k-voxelcraft
+- The Black Cat's Escape (2025) door Zang0l0tino - MIT - https://github.com/Zang0l0tino/The-black-cat-s-escape
+- Neon Dungeon (2017) door Attila Horváth - MIT - https://github.com/attilahorvath/neon-dungeon
+- Offline Paradise (2018) door Pim Schreurs - MIT - https://github.com/sirxemic/js13k-game
+- Roulette (2015) door razh - MIT - https://github.com/razh/js13k-2015
+- Templar's Final Stand (2024) door Leo Kuo - MIT - https://github.com/leokuo0724/Templar-s-Final-Stand
+- 404kph (2020) door Jeremy Burns - MIT - https://github.com/jaburns/js13k2020
+- Submersible Warship 2063 (2018) door Jerome Lecomte - MIT - https://github.com/herebefrogs/submersible-warship-2063
+- Origin (2013) door Evan Hahn - Unlicense - https://github.com/EvanHahn/js13kgames-2013
+- Death Rider (2022) door Csaba Csecskedi - MIT - https://github.com/tricsi/deathrider
+- I Want to Help Fight the Demon Overlord, but I'm Just an Intern (2019) door Dietrich Epp - MIT - https://github.com/depp/intern-apocalypse
+- Just go straight (2017) door Pierre Gimond - GPL-3.0 - https://github.com/Gimond/just-go-straight
+- CRASIS (2014) door Mike Helgeson, Kevin Ennis - MIT - https://github.com/kevincennis/js13k
+- Soyuz 404 (2020) door Markus Fisch - Unlicense - https://github.com/markusfisch/Sojuz404
+- ESCAPE (2021) (2021) door Michał Budzyński, Stanisław Małolepszy - ISC - https://github.com/piesku/urwisek
+- Bit Butcher (2022) door Luke Nickerson - MIT - https://github.com/deathraygames/bit-butcher
+- Cathedral builder (2023) door Homer Dilpleu - MIT - https://github.com/HomerDilpleu/CathedralBuilder
+- Ribbit Smash (2015) door Jason - Apache-2.0 - https://github.com/loktar00/ribbitsmash
+- BlackCat_Hacker (2025) door Zach - MIT - https://github.com/Beanminchild/BlackCat_Hacker
+- LOGOUT (2018) door Michał Budzyński, Stanisław Małolepszy - ISC - https://github.com/piesku/LOGOUT
+- Lost Marbles (2017) door Rene Hangstrup Møller - MIT - https://github.com/rhmoller/lost-marbles
+- Safe Space (2021) door Eric Rowell - MIT - https://github.com/ericdrowell/SafeSpace
+- SECTOR 13 (2024) door Ben Fox - MIT - https://github.com/BenjaminWFox/Sector-13-Js13k-2024
+- Mongol March (2023) door Leo Kuo - MIT - https://github.com/leokuo0724/mongol-march
+- Blast 13 kilobytes (2014) door Mark Vasilkov - MIT - https://github.com/mvasilkov/blast-js13k
+- The Matr13k (2018) door Giovanny Beltrán - MIT - https://github.com/agar3s/js13k2018
+- Biralo (2025) door smiley405 - MIT - https://github.com/smiley405/biralo
+- Dewdrop Farm (2020) door Frank Mitchell - MIT - https://github.com/onefrankguy/dewdrop-farm
+- 3DC5S (2021) door burntcustard, Reece Bennett - MIT - https://github.com/burntcustard/js13k-2021-space
+- 2AP: Backyard Assault (2019) door Alexander Petrov - MIT - https://github.com/baturinsky/2ap
+- Afterlife (2022) door Michał Budzyński, Stanisław Małolepszy - ISC - https://github.com/piesku/duszki
+- Unloved 13 (2024) door Homer Dilpleu - MIT - https://github.com/HomerDilpleu/Unloved13
+- Yet Another Space Shooter (2020) door Nicholas Carlini - GPL-3.0 - https://github.com/carlini/js13k2020-yet-another-space-shooter
+- JunoJS (2013) door Robert Kotecki - MIT - https://github.com/seemerlin/JunoJs
+- SHUTTLEDECK (2021) door Ariel Wexler - MIT - https://github.com/arikwex/space-js13k2021
+- ap11 (2014) door Aurélio Santos - GPL-3.0 - https://github.com/aurhe/ap11
+- Audio Dash (2018) door Steven Lambert - MIT - https://github.com/straker/js13k-2018
+- Moai Alley (2023) door Noncho Savov - MIT - https://github.com/foumart/JS.13kGames.2023_MoaiAlley
+- Happy Birthday, Jerry! (2025) door Matt McKenna - MIT - https://github.com/mtmckenna/js13k2025
+- Roll Tanks (2020) door David Durham - MIT - https://github.com/daviddurham/roll-tanks
+- Bee Kind (2022) door Jasper Renow-Clarke - MIT - https://github.com/picosonic/js13k-2022
+- Star-Crasher (2018) door Luke Nickerson - MIT - https://github.com/deathraygames/star-crasher
+- Airspace Alpha Zulu (2021) door Jasper Renow-Clarke - MIT - https://github.com/picosonic/js13k-2021
+- Cursed Elevator (2024) door Sebastian Dorn - MIT - https://github.com/sebadorn/js13k-2024-triskaidekaphobia
+- Flour Oh! Flour (2020) door Arthur Brongniart - MIT - https://github.com/Platane/flour-oh-flour
+- Jewelsback (2019) door Erick Petrucelli - MIT - https://github.com/ErickPetru/js13k-jewelsback
+- Entangolf (2024) door Matt McKenna - MIT - https://github.com/mtmckenna/js13k2024
+- Road: The Game (2014) door Tim Pietrusky, Mads Cordes - MIT - https://github.com/4ae9b8/roadthegame
+- Enmeshed (2018) door Mark Barr - MIT - https://github.com/mdbarr/enmeshed
+- Witches Cauldron (2025) door Ben Fox - MIT - https://github.com/BenjaminWFox/Familiar-js13k-2025
+- Monster Steps (2024) door Grzegorz Tańczyk - Apache-2.0 - https://github.com/gamedevpl/monster-steps-js13k-2024
+- Invertagon (2015) door Pixel Jerry - MIT - https://github.com/PixelJerry/JS13K_Invertagon
+- Castle wars (2023) door Mefistofel - MIT - https://github.com/mefist0fel/CastleWarsJS
+- asdf (2012) door Tim Pietrusky - MIT - https://github.com/TimPietrusky/asdf
+- Planet Figadore has gone OFFLINE (2018) door Jasper Renow-Clarke - MIT - https://github.com/picosonic/js13k-2018
+- Sopwith Back (2019) door Andrew Higson-Smith - Unlicense - https://github.com/ElementalSystems/sopwith13k
+- Go Forth and Conquer (2023) door Brian Hambley - MIT - https://github.com/Hambo3/goforth
+- SPACETAXI (2021) door Christoph Schansky - GPL-3.0 - https://github.com/DerBenniBanni/js13k_2021_spacetaxi
+- 13 Samurai (2023) door Andrei Iacob - MPL-2.0 - https://github.com/porumbeii/13-samurai
+- Terraform (2014) door Steven Lambert - MIT - https://github.com/straker/terraform
+- The Void is Online (2018) door Marc Guinea - MIT - https://github.com/mguinea/the-void-is-online
+- Dodos — Escaping from Extinction (2013) door Aurélio A. Heckert - GPL-3.0 - https://github.com/aurium/dodos
+- Tanky McTankface (2019) door Frederik Petersen - MIT - https://github.com/FrederikP/tanky-mc-tankface
+- Volcano Drop (2022) door Justin Meiners, Robert Williams - GPL-2.0 - https://github.com/justinmeiners/js13k-2022-volcano-drop
+- Stay Safe (2021) door Christian Staudte, Robin Kehl - MIT - https://github.com/t4khosu/2021-js13
+- They Follow (2018) door Tero Jäntti, Sami Heikkinen - MIT - https://github.com/tkjantti/js13kgames-2018
+- Meandering Medieval Merchant (2023) door Luke Cann - MIT - https://github.com/lcapps-luke/js13k-13th-century
+- Mochi and the midnight escape (2025) door Jasper Renow-Clarke - MIT - https://github.com/picosonic/js13k-2025
+- Neptune Blue (2014) door razh - MIT - https://github.com/razh/neptune-blue-js13k-2014
+- Cat Goric: Escape from the Warp Chamber (2021) door Victor Nogueira - MIT - https://github.com/felladrin/js13k-2021
+- Super Benji (2025) door Harvey Seager - MIT - https://github.com/hseager/super-benji
+- Convo IRL (2018) door Matt McKenna - MIT - https://github.com/mtmckenna/convoirl
+- Two Ships Passing In The Night (2021) door razh - MIT - https://github.com/razh/js13k-2021
+- Musa's Quest (2023) door Markus Fisch - Unlicense - https://github.com/markusfisch/MusasQuest
+- Rin the Cat Sorceresses (2025) door LuoPeiran - MIT - https://github.com/halfTree-dev/rin-the-cat-sorceresses
+- Game of Life: Fight To The Death (2014) door Sergey Chernykh - MIT - https://github.com/serglider/Game-of-Life-Fight-To-The-Death
+- Network Hell (2018) door Zack Urben - MIT - https://github.com/zackurben/js13k-2018
+- Galaxies (2021) door Pim Schreurs - MIT - https://github.com/sirxemic/js13k-2021
+- Cathar (2023) door Christian Staudte, Tim Streicher - Apache-2.0 - https://github.com/t4khosu/JS13K-2023
+- rollermaze (2024) door Jasper Renow-Clarke - MIT - https://github.com/picosonic/js13k-2024
+- Plunder Survivors (2023) door Matt McKenna - MIT - https://github.com/mtmckenna/js13k2023
+- Silly Goose and Moose (2014) door christoffee - MIT - https://github.com/christoffee/Silly-Gooses
+- Don't Die To Ghosts (2022) door Cliff Earl - MIT - https://github.com/Antix-Development/Dont-Die-To-Ghosts
+- Salvadoran Reclamation: MS-13 (2024) door IroncladDev - MIT - https://github.com/IroncladDev/salvadoran-reclamation
+- Odyssey (2024) door Noncho Savov - MIT - https://github.com/foumart/JS.13kGames.2024_Odyssey
+- Azetz (2021) door Guillermo - Apache-2.0 - https://github.com/inflagames/azetz
+- The Elemental Quest (2014) door Paul Brunt - MIT - https://github.com/supereggbert/JohnnySmiterII
+- AUD13ND (2024) door Mike Helgeson - MIT - https://github.com/mhelgeson/js13k-2024-aud13nd
+- 9-Lives (2025) door devyn styles - MIT - https://github.com/devynstyles/9-Lives
+- Death Game (2022) door Luke Cann - MIT - https://github.com/lcapps-luke/js13k-death
+- Shield Maiden (2014) door Ernesto Torres - MIT - https://github.com/ehtd/js13
+- Idle Necromancer (2022) door Paweł Jamróz 'CutFuyi' - Apache-2.0 - https://github.com/CutFuyi/JS13KGAMES-2022---Idle-Necromancer
+- Shikken (2023) door Luke Nickerson - MIT - https://github.com/deathraygames/shikken-13k
+- Mentat (2012) door Frank Mitchell - MIT - https://github.com/onefrankguy/mentat
+- Cybergrid-13 (2016) door Igor Khotin - Apache-2.0 - https://github.com/invadium/cybergrid-13
+- Lost Treasures (2017) door Markus Fisch - Unlicense - https://github.com/markusfisch/LostTreasures
+- gl1tch.exe (2016) door razh - MIT - https://github.com/razh/js13k-2016
+- Oh no! All the textures are 404! (2020) door Michał Budzyński, Stanisław Małolepszy - ISC - https://github.com/piesku/krates
+- Glitch Yeagers (2016) door Markus Fisch - Unlicense - https://github.com/markusfisch/GlitchYeagers
+- Lost Vision (2020) door Ruud Schroën - MIT - https://github.com/roedesh/lostvision
+- City of Lost Drones (2017) door Igor Khotin - Apache-2.0 - https://github.com/invadium/dronepolis
+- they will find you (2017) door razh - MIT - https://github.com/razh/js13k-2017
+- Conflict Management (2019) door Markus Fisch - Unlicense - https://github.com/markusfisch/ConflictManagement
+- Not Found (2020) door Trezy - BSD-3-Clause - https://github.com/birbhouse-games/js13k-2020
+- Humwin & Darbold (2021) door Markus Fisch - Unlicense - https://github.com/markusfisch/HumwinAndDarbold
+- Raccoon Transport 404 (2020) door Gabor Héja - MIT - https://github.com/gheja/js13k2020
+- Lost Time (2017) door Luke Lanchester - MIT - https://github.com/Dachande663/js13k-2017-lost
+- ScriptFox13k (2021) door Adam Reeves - MIT - https://github.com/adam-adair/ScriptFox13k
+- Theo's Escape (2016) door Csaba Csecskedi - MIT - https://github.com/tricsi/theo
+- An Offline Life (2018) door André Jaenisch - GPL-3.0 - https://github.com/Ryuno-Ki/js13kgames-2018
+- Cat Shooter Ritual Catacombs (2025) door Dmytro Kozhukhar - MIT - https://github.com/dkozhukhar/cat-shooter
+- How I Saved the Internet (2018) door Gérôme Levoux, Josselin Tillay-Doledec - MIT - https://github.com/glevoux/js13k2018
+- Thirteen (2024) door Marcin Walczak - MIT - https://github.com/wiserim/js13k-2024-13
+- Find All Pages (2020) door Stacks Hub - MIT - https://github.com/stackshub/pages
+- DECK 13 (2024) door Almar Suarez - MIT - https://github.com/wololoa/js13k2024
+- Guardian Cat (2025) door Camilo Ramírez - MIT - https://github.com/jucarave/js13k-2025
+- Predecessors (2023) door Tero Jäntti, Sami Heikkinen - MIT - https://github.com/sz1521/13th_century
+- Lost City Of S (2024) door Markus Fisch - Unlicense - https://github.com/markusfisch/LostCityOfS
