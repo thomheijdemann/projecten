@@ -9,6 +9,12 @@
     if (/^[0-9]$/.test(k)) return "Digit" + k;
     return k;
   }
+  // pijltjes, spatie en Page Up/Down mogen nooit de feed eromheen laten scrollen (het spel krijgt de toets wel gewoon)
+  var SCHUIF = { ArrowUp: 1, ArrowDown: 1, ArrowLeft: 1, ArrowRight: 1, " ": 1, PageUp: 1, PageDown: 1, Home: 1, End: 1 };
+  window.addEventListener("keydown", function (e) {
+    var t = e.target, tik = t && (t.isContentEditable || /^(INPUT|TEXTAREA|SELECT)$/.test(t.tagName));
+    if (SCHUIF[e.key] && !tik) e.preventDefault();
+  }, true);
   window.addEventListener("message", function (e) {
     var d = e.data;
     if (!d || typeof d.sgToets !== "string") return;
