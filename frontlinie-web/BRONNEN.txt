@@ -1,0 +1,18 @@
+FRONTLINIE (browserversie) - bronnen en licenties
+
+Soldaat (vijanden en je eigen armen): "Vietnam Soldier (rigged)" door Pieter Ferreira
+  https://sketchfab.com/3d-models/vietnam-soldier-rigged-35a41ba86fba47f981024f2ce32b1a30
+  Licentie CC BY 4.0 (http://creativecommons.org/licenses/by/4.0/). Veranderd: in Blender verlicht naar 36k driehoeken,
+  eigen animaties (staan, lopen, rennen, sterven) erbij, en voor het web textures verkleind.
+
+Poly Haven (polyhaven.com), licentie CC0:
+  textures: asphalt_02, concrete_floor_worn_001, corrugated_iron, brick_wall_02, brown_planks_05, metal_plate
+  lucht: abandoned_tank_farm_04
+  modellen: concrete_road_barrier, concrete_road_barrier_02, Barrel_01, Barrel_02, barrel_03, old_military_crate,
+            cardboard_box_01, old_tyre, metal_trash_can, metal_jerrycan, modular_chainlink_fence, covered_car,
+            nettle_plant, dandelion_01, bolt_action_rifle_7_62
+  Voor het web verkleind (meestal 1K-textures) met tools/maak-assets.py.
+
+Karabijn: zelf gemaakt in Blender (frontlinie/blender/karabijn.py).
+three.js r186 (MIT), zie lib/three-LICENSE.txt.
+Geluiden: allemaal in code gemaakt (spel.js, bouwGeluiden).
