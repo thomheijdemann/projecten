@@ -13,6 +13,10 @@ Poly Haven (polyhaven.com), licentie CC0:
             nettle_plant, dandelion_01, bolt_action_rifle_7_62
   Voor het web verkleind (meestal 1K-textures) met tools/maak-assets.py.
 
+Robot "Fixer" (de speler, eerste en derde persoon): Sketchfab, licentie CC BY 4.0 volgens Thom; NAAM VAN DE MAKER NOG INVULLEN.
+  Veranderd: botten hernoemd en animaties omgezet in Blender (frontlinie/blender/maak-fixer.sh), textures verkleind.
+
 Karabijn: zelf gemaakt in Blender (frontlinie/blender/karabijn.py).
+Pistool: zelf gemaakt in Blender (frontlinie/blender/pistool.py).
 three.js r186 (MIT), zie lib/three-LICENSE.txt.
 Geluiden: allemaal in code gemaakt (spel.js, bouwGeluiden).
